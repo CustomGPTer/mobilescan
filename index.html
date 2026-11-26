@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile Scan: mobile signal, mast finder and 5G check for Android, free with no adverts</title>
+<meta name="description" content="Mobile Scan is a free Android mobile signal app: live signal and 5G check, the mast you are using on an offline map, a signal finder, a fake mast check, mobile speed tests, coverage logging and evidence reports for your network. No adverts, no account, and nothing leaves your phone.">
+<meta name="author" content="Jonathan Jackson">
+<link rel="canonical" href="https://customgpter.github.io/mobilescan/">
+<meta name="theme-color" content="#f4f3fc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070818" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mobile Scan">
+<meta property="og:title" content="Mobile Scan: mobile signal, mast finder and 5G check for Android, free with no adverts">
+<meta property="og:description" content="Mobile Scan is a free Android mobile signal app: live signal and 5G check, the mast you are using on an offline map, a signal finder, a fake mast check, mobile speed tests, coverage logging and evidence reports for your network. No adverts, no account, and nothing leaves your phone.">
+<meta property="og:url" content="https://customgpter.github.io/mobilescan/">
+<meta property="og:image" content="https://customgpter.github.io/mobilescan/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mobile Scan&#x27;s home screen: a signal health score with the phone linked to its mast, the distance to the mast and the band in use">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="preload" href="./assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/site.css?v=1">
+<link rel="stylesheet" href="./assets/house.css?v=1">
+<link rel="stylesheet" href="./assets/apps-list.css?v=1">
+<script src="./assets/apps-list.js?v=1" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mobile Scan","url":"https://customgpter.github.io/mobilescan/","description":"Mobile Scan is a free Android mobile signal app: live signal and 5G check, the mast you are using on an offline map, a signal finder, a fake mast check, mobile speed tests, coverage logging and evidence reports for your network. No adverts, no account, and nothing leaves your phone.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 10 or later","softwareVersion":"1.0.0","downloadUrl":"https://github.com/CustomGPTer/mobilescan/releases/latest/download/MobileScan.apk","releaseNotes":"https://customgpter.github.io/mobilescan/releases.html","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"inLanguage":"en-GB","image":"https://customgpter.github.io/mobilescan/assets/og.png","featureList":["Live signal","Real 5G check","Band and frequency","Both SIMs","The mast you are using","Offline map","Coverage logging","Fake mast check","Signal Finder","Why is my signal bad?","Phone or network?","Mobile speed test"],"author":{"@type":"Person","name":"Jonathan Jackson"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Mobile Scan really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no paid version, no subscription and no adverts, and nothing in the app is locked."}},{"@type":"Question","name":"Is it on Google Play?","acceptedAnswer":{"@type":"Answer","text":"No. Mobile Scan is a personal project and is downloaded from this site as an Android app file. It needs Android 10 or later."}},{"@type":"Question","name":"Why does it need my location?","acceptedAnswer":{"@type":"Answer","text":"Android only lets apps read mobile signal and mast details when location permission is granted. Your location is used to place masts and your signal trail on the map, and is kept only on your phone."}},{"@type":"Question","name":"Does it need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Signal, masts and downloaded map areas all work offline. It goes online only for speed tests, downloading map areas or the mast pack, and online mast lookups if you switch them on."}},{"@type":"Question","name":"Where do the mast positions come from?","acceptedAnswer":{"@type":"Answer","text":"From the UK mast pack, which you download free from OpenCelliD with your own key, and from positions the app learns on your phone as you move. They are estimates, not the exact spot of the mast."}},{"@type":"Question","name":"Why does the 5G check need Android 11?","acceptedAnswer":{"@type":"Answer","text":"Android 10 does not tell apps whether the 5G icon means real 5G. On Android 11 and later Mobile Scan shows the real answer."}},{"@type":"Question","name":"Can it prove a mast is fake?","acceptedAnswer":{"@type":"Answer","text":"No. It looks for five warning signs, such as a sudden drop to 2G or a mast that has never been seen before, and tells you how many it found. They are signs, not proof."}},{"@type":"Question","name":"Does it drain the battery?","acceptedAnswer":{"@type":"Answer","text":"Not while it is closed, unless you switch on background monitoring or coverage logging. Both are off until you choose them, and both show a notification while they run."}},{"@type":"Question","name":"How much data does a speed test use?","acceptedAnswer":{"@type":"Answer","text":"Usually 50 to 300 MB depending on your speed. The app warns you first, and scheduled tests are shorter."}},{"@type":"Question","name":"Does it work on an iPhone?","acceptedAnswer":{"@type":"Answer","text":"No. Mobile Scan is for Android phones and tablets only."}},{"@type":"Question","name":"Who made it?","acceptedAnswer":{"@type":"Answer","text":"Mobile Scan is made by Jonathan Jackson, an independent developer in the United Kingdom."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+<div class="wrap">
+<a class="brand" href="./" aria-label="Mobile Scan home"><svg viewBox="0 0 108 108" aria-hidden="true"><defs><radialGradient id="msa" gradientUnits="userSpaceOnUse" cx="54" cy="46" r="76"><stop offset="0" stop-color="#1E1650"/><stop offset=".5" stop-color="#0B0E2A"/><stop offset="1" stop-color="#050916"/></radialGradient><linearGradient id="msb" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="78" y2="82"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#msa)"/><g fill="none" stroke="url(#msb)" stroke-linecap="round" stroke-linejoin="round"><path d="M54 47L44.5 80M54 47L63.5 80" stroke-width="4.6"/><path d="M49.9 60.5L61.4 72.5M58.1 60.5L46.6 72.5M44.5 80L63.5 80" stroke-width="3"/><path d="M44.47 38.5A11 11 0 0 0 44.47 49.5M63.53 38.5A11 11 0 0 1 63.53 49.5" stroke-width="4.2"/><path d="M37.55 34.5A19 19 0 0 0 37.55 53.5M70.45 34.5A19 19 0 0 1 70.45 53.5" stroke-width="4.2"/></g><circle cx="54" cy="44" r="4.4" fill="#fff"/><circle cx="37.55" cy="34.5" r="2" fill="#E9D5FF"/><circle cx="70.45" cy="53.5" r="2" fill="#C7D2FE"/></svg><span>Mobile Scan</span></a>
+<nav aria-label="Main"><ul><li><a href="./#features">Features</a></li><li><a href="./compare.html">Compare</a></li><li><a href="./releases.html">Releases</a></li><li><a class="more-apps" href="./more-apps.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>More apps</a></li></ul></nav>
+<a class="button small" href="https://github.com/CustomGPTer/mobilescan/releases/latest/download/MobileScan.apk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+</div>
+</header>
+<main id="main">
+<div class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<h1>Know your signal. Find your mast. Prove it to your network.</h1>
+<p class="lede">Mobile Scan shows how good your mobile signal really is, which mast you are using and where it is, and whether you really have 5G. It tells you in plain words why your signal is bad and what to do about it.</p><p class="lede">Map your coverage on an offline map, find the best spot in the room with the signal finder, check for fake masts, test your mobile speed and send your network a PDF report as proof. Nothing leaves your phone.</p>
+
+<p class="get" id="download"><a class="button" href="https://github.com/CustomGPTer/mobilescan/releases/latest/download/MobileScan.apk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download for Android</a><a class="aside" href="#install">How to install</a></p>
+<ul class="pills"><li>Version 1.0.0</li><li>Android 10 or later</li><li>12.9 MB</li></ul>
+<p class="facts">Free, with nothing to unlock. No adverts, no account with the developer, no tracking. <a href="compare.html">Compare</a> or read the <a href="releases.html">release notes</a>.</p>
+<p class="facts">Chrome may say the file might be harmful. It shows this for app files that do not come from Google Play. Choose Download anyway.</p>
+</div>
+<div class="hero-phone"><div class="phone"><img src="./assets/screens/home.png" alt="Home: a signal health score, your phone linked to its mast with the distance and band, and the real 5G check." width="393" height="852" fetchpriority="high"></div></div>
+</div>
+</div>
+
+<section class="promises" aria-label="In short">
+<div class="wrap"><ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>No adverts</b><span>None in the app and none on this site.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>Nothing to buy</b><span>Every feature is free, with nothing locked.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>No account</b><span>Nothing to sign up for.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>Stays on your phone</b><span>Your signal history, masts and maps never leave it.</span></span></li></ul></div>
+</section>
+
+<section id="screens" aria-labelledby="screens-h">
+<div class="wrap">
+<h2 id="screens-h">A look inside</h2>
+<p class="intro">These are the real screens, drawn from the app&#x27;s own code with made-up masts and results. Swipe or scroll sideways to see them all.</p>
+<div class="gallery" tabindex="0" role="region" aria-label="Screens from Mobile Scan"><figure class="shot"><div class="phone"><img src="./assets/screens/home.png" alt="Home: a signal health score, your phone linked to its mast with the distance and band, and the real 5G check." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Home: a signal health score, your phone linked to its mast with the distance and band, and the real 5G check.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/signal.png" alt="Signal in Expert mode: the dial, a live three-minute graph, the band and frequency, and every detail of the cell." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Signal in Expert mode: the dial, a live three-minute graph, the band and frequency, and every detail of the cell.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/map.png" alt="The map in the app&#x27;s own colours: masts, your signal trail coloured by strength, dead spots and the line to your mast." width="393" height="852" loading="eager" decoding="async"></div><figcaption>The map in the app&#x27;s own colours: masts, your signal trail coloured by strength, dead spots and the line to your mast.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/masts.png" alt="Masts: the one you are using, the fake mast check, and the masts and cells around you with distance and direction." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Masts: the one you are using, the fake mast check, and the masts and cells around you with distance and direction.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/finder.png" alt="Signal Finder: beeps and vibration that speed up as the signal improves, with an arrow towards your mast." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Signal Finder: beeps and vibration that speed up as the signal improves, with an arrow towards your mast.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/diagnose.png" alt="Why is my signal bad? The causes ranked, biggest first, with what to do about each." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Why is my signal bad? The causes ranked, biggest first, with what to do about each.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/speed.png" alt="A mobile speed test: download, upload, delay and a lag grade, tagged with the mast, band and signal." width="393" height="852" loading="eager" decoding="async"></div><figcaption>A mobile speed test: download, upload, delay and a lag grade, tagged with the mast, band and signal.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/monitor.png" alt="Background monitoring: the signal number in the status bar and alerts for lost signal, 2G and fake mast signs." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Background monitoring: the signal number in the status bar and alerts for lost signal, 2G and fake mast signs.</figcaption></figure></div>
+</div>
+</section>
+
+<section id="how" aria-labelledby="how-h">
+<div class="wrap">
+<h2 id="how-h">How it works</h2>
+<p class="intro">Mobile Scan reads what your phone already knows about the mobile network and the masts around it, and works out the rest on the phone.</p>
+<ol class="steps"><li><h3>Open it</h3><p>Your signal health score appears straight away, with the mast you are using, how far away it is and whether you really have 5G.</p></li><li><h3>Find out why</h3><p>Tap Why is my signal bad? and it checks your signal, network type, band, mast and speed, then lists the causes with the fix for each.</p></li><li><h3>Prove it</h3><p>Log your coverage as you go about your day, then send your network a PDF report showing the signal, dead spots and speed tests.</p></li></ol>
+</div>
+</section>
+
+<section id="features" aria-labelledby="features-h">
+<div class="wrap">
+<h2 id="features-h">Everything is in, and all of it is free</h2>
+<p class="intro">Nothing below is held back for a paid tier, because there is no paid tier.</p>
+<div class="groups"><div class="group"><h3>Your signal</h3><dl><div><dt>Live signal</dt><dd>Strength, quality and noise with plain-English ratings, a live graph, and a Simple or Expert view.</dd></div><div><dt>Real 5G check</dt><dd>True 5G, 5G with 4G, the 5G icon only, or no 5G, so you know what the icon in the corner really means.</dd></div><div><dt>Band and frequency</dt><dd>The band in use, its frequency, what it is good for, its width and when bands are combined.</dd></div><div><dt>Both SIMs</dt><dd>Dual-SIM phones show both networks side by side, with a switch on every screen.</dd></div></dl></div><div class="group"><h3>Masts and maps</h3><dl><div><dt>The mast you are using</dt><dd>Its number, band and distance, with its position from the UK mast pack or learned on your phone.</dd></div><div><dt>Offline map</dt><dd>Download the area around you and the map works with no internet at all, in the app's own colours.</dd></div><div><dt>Coverage logging</dt><dd>Your signal recorded as you move, drawn on the map by strength, with the dead spots marked.</dd></div><div><dt>Fake mast check</dt><dd>Five warning signs of a fake mast, with a plain verdict and an alert if you switch them on.</dd></div></dl></div><div class="group"><h3>Find and fix</h3><dl><div><dt>Signal Finder</dt><dd>Walk around and the beeps speed up as the signal gets better, with an arrow towards your mast.</dd></div><div><dt>Why is my signal bad?</dt><dd>The causes ranked, biggest first, with what to change on the phone or ask your network.</dd></div><div><dt>Phone or network?</dt><dd>Guided checks to tell whether the problem is your phone or the network, with UK network status pages.</dd></div><div><dt>Mobile speed test</dt><dd>Always over mobile data, even on WiFi, with delay, a lag grade and the mast and band it used.</dd></div></dl></div><div class="group"><h3>Keeps watch</h3><dl><div><dt>Background monitoring</dt><dd>Your signal number in the status bar, and alerts for lost signal, drops to 2G and weak signal. Off until you switch it on.</dd></div><div><dt>Scheduled speed tests</dt><dd>Every 3, 6, 12 or 24 hours while the app is closed.</dd></div><div><dt>Reports and backup</dt><dd>PDF evidence reports, CSV and KML files for Google Earth, and a backup locked with your own password.</dd></div><div><dt>Widgets and tile</dt><dd>Your signal on the home screen, and the signal in Quick Settings.</dd></div></dl></div></div>
+</div>
+</section>
+
+<section id="privacy" aria-labelledby="privacy-h">
+<div class="wrap">
+<h2 id="privacy-h">Private by design</h2>
+<ul class="plain"><li><h3>No servers of our own</h3><p>There is no account and no server. Everything Mobile Scan keeps stays on your phone.</p></li><li><h3>No ads, no tracking</h3><p>There is no advertising, analytics or tracking, in the app or on this site.</p></li><li><h3>Offline first</h3><p>The map and mast positions work with no internet. Online mast lookups and the online map stay off until you switch them on.</p></li></ul>
+</div>
+</section>
+
+<section id="install" aria-labelledby="install-h">
+<div class="wrap">
+<h2 id="install-h">Installing and updating</h2>
+<p class="intro">Mobile Scan is not on Google Play, so your phone asks a couple of extra questions the first time.</p>
+<ol class="steps"><li><h3>Download the app file</h3><p>Tap Download on your phone. The file is called MobileScan.apk and is about 12.9 MB. If Chrome says the file might be harmful, choose Download anyway.</p></li><li><h3>Allow the install</h3><p>Open the file. The first time, Android asks you to allow your browser to install apps. Allow it, go back and tap Install. If Google Play Protect steps in, choose More details, then Install anyway.</p></li><li><h3>Updating later</h3><p>Mobile Scan does not update itself. In Settings or About, Check for updates opens the release notes page in your browser. Install the new file over the old one and your history, masts, map areas and settings are kept.</p></li></ol>
+<p class="after-table">Version 1.0.0, released 26 November 2026. See the <a href="releases.html">release notes</a>, or <a href="releases.html#checking">check your download</a>.</p>
+</div>
+</section>
+
+<section id="questions" aria-labelledby="questions-h">
+<div class="wrap">
+<h2 id="questions-h">Questions</h2>
+<div class="faq"><details><summary>Is Mobile Scan really free?</summary><p>Yes. There is no paid version, no subscription and no adverts, and nothing in the app is locked.</p></details><details><summary>Is it on Google Play?</summary><p>No. Mobile Scan is a personal project and is downloaded from this site as an Android app file. It needs Android 10 or later.</p></details><details><summary>Why does it need my location?</summary><p>Android only lets apps read mobile signal and mast details when location permission is granted. Your location is used to place masts and your signal trail on the map, and is kept only on your phone.</p></details><details><summary>Does it need the internet?</summary><p>No. Signal, masts and downloaded map areas all work offline. It goes online only for speed tests, downloading map areas or the mast pack, and online mast lookups if you switch them on.</p></details><details><summary>Where do the mast positions come from?</summary><p>From the UK mast pack, which you download free from OpenCelliD with your own key, and from positions the app learns on your phone as you move. They are estimates, not the exact spot of the mast.</p></details><details><summary>Why does the 5G check need Android 11?</summary><p>Android 10 does not tell apps whether the 5G icon means real 5G. On Android 11 and later Mobile Scan shows the real answer.</p></details><details><summary>Can it prove a mast is fake?</summary><p>No. It looks for five warning signs, such as a sudden drop to 2G or a mast that has never been seen before, and tells you how many it found. They are signs, not proof.</p></details><details><summary>Does it drain the battery?</summary><p>Not while it is closed, unless you switch on background monitoring or coverage logging. Both are off until you choose them, and both show a notification while they run.</p></details><details><summary>How much data does a speed test use?</summary><p>Usually 50 to 300 MB depending on your speed. The app warns you first, and scheduled tests are shorter.</p></details><details><summary>Does it work on an iPhone?</summary><p>No. Mobile Scan is for Android phones and tablets only.</p></details><details><summary>Who made it?</summary><p>Mobile Scan is made by Jonathan Jackson, an independent developer in the United Kingdom.</p></details></div>
+</div>
+</section>
+
+<section class="closing" aria-labelledby="closing-h">
+<div class="wrap">
+<div><h2 id="closing-h">Get the signal you pay for</h2><p>Free, with no adverts and nothing to unlock. Made by the developer of several other free Android apps: <a href="more-apps.html">see them all</a>.</p></div>
+<a class="button" href="https://github.com/CustomGPTer/mobilescan/releases/latest/download/MobileScan.apk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download for Android</a>
+</div>
+</section>
+</main>
+<footer class="colophon">
+<div class="wrap">
+<div>
+<a class="brand" href="./" aria-label="Mobile Scan home"><svg viewBox="0 0 108 108" aria-hidden="true"><defs><radialGradient id="msa" gradientUnits="userSpaceOnUse" cx="54" cy="46" r="76"><stop offset="0" stop-color="#1E1650"/><stop offset=".5" stop-color="#0B0E2A"/><stop offset="1" stop-color="#050916"/></radialGradient><linearGradient id="msb" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="78" y2="82"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#msa)"/><g fill="none" stroke="url(#msb)" stroke-linecap="round" stroke-linejoin="round"><path d="M54 47L44.5 80M54 47L63.5 80" stroke-width="4.6"/><path d="M49.9 60.5L61.4 72.5M58.1 60.5L46.6 72.5M44.5 80L63.5 80" stroke-width="3"/><path d="M44.47 38.5A11 11 0 0 0 44.47 49.5M63.53 38.5A11 11 0 0 1 63.53 49.5" stroke-width="4.2"/><path d="M37.55 34.5A19 19 0 0 0 37.55 53.5M70.45 34.5A19 19 0 0 1 70.45 53.5" stroke-width="4.2"/></g><circle cx="54" cy="44" r="4.4" fill="#fff"/><circle cx="37.55" cy="34.5" r="2" fill="#E9D5FF"/><circle cx="70.45" cy="53.5" r="2" fill="#C7D2FE"/></svg><span>Mobile Scan</span></a>
+<p>&copy; 2026 Jonathan Jackson. Mobile Scan is an independent app.</p>
+<p>This site uses no cookies and no tracking.</p>
+<p>Set in Bricolage Grotesque and Atkinson Hyperlegible.</p>
+</div>
+<nav aria-label="The app"><h2>The app</h2><ul>
+<li><a href="./">Home</a></li>
+<li><a href="./compare.html">Compare</a></li>
+<li><a href="./releases.html">Release notes</a></li>
+
+</ul></nav>
+<nav aria-label="Legal"><h2>Legal</h2><ul>
+<li><a href="./privacy.html">Privacy policy</a></li>
+<li><a href="./terms.html">Terms of use</a></li>
+<li><a href="./licences.html">Licences</a></li>
+</ul></nav>
+<nav aria-label="More"><h2>More</h2><ul>
+<li><a href="./more-apps.html">More apps</a></li>
+<li><a href="https://customgpter.github.io/">All apps</a></li>
+<li><a href="https://github.com/CustomGPTer/mobilescan/issues">Contact</a></li>
+</ul></nav>
+</div>
+</footer>
+</body>
+</html>
