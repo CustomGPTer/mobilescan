@@ -1,7 +1,7 @@
-**Speed tests fixed.** On some phones the mobile speed test stopped with "Test didn't finish". Mobile Scan now waits until mobile data is ready and sends the whole test over it, and tries again before giving up.
+Mobile Scan 1.0.2 ties the app into TorusApps.com.
 
-- If a test still can't finish, the message now says why.
+- Check for updates (Settings and About) now asks the signed catalogue on TorusApps.com, only when you tap it; when a newer version is out it says Update available and the next tap opens the Mobile Scan page.
+- About now has Website, More apps, Privacy policy and Email links to torusapps.com, and a Developed by Jonathan Jackson line.
+- The WiFi Scan shortcut falls back to torusapps.com/wifiscan/ when WiFi Scan isn't installed.
 
-Install it over 1.0.0: your history, masts, map areas and settings are kept.
-
-Android 10 or later. 12.9 MB. SHA-256 `933c2b8b144d1c1cb3c69c46cd0b8d9ca115424e43cdce653a7a3403322c8848`
+Installs over the earlier version and keeps everything.
